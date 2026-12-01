@@ -1,0 +1,21 @@
+# System, editor, and Python caches.
+.DS_Store
+.idea/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments.
+.venv/
+venv/
+cnn_env/
+
+# Generated training artifacts.
+worrrrk/data/stocks_dataset/
+worrrrk/new_model_res/
+worrrrk/torch_ta/
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.log
